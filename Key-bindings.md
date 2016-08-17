@@ -14,6 +14,6 @@
 |Description|Key binding|
 |---|---|
 |Reload window|Ctrl/CMD + R|
-|Toggle focus mode|Ctrl/CMD + \|
+|Toggle focus mode|Ctrl/CMD + \\|
 |Toggle vim mode|Ctrl/CMD + I|
 |Toggle developer tools|Ctrl/CMD + Alt + I|
