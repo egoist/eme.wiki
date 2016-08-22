@@ -1,4 +1,4 @@
-Since: `v0.8`
+Since: `v0.8`<br>
 Shortcut: <kbd>CMD/Ctrl + K</kbd>
 
 ---
