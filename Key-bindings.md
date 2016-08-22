@@ -14,6 +14,14 @@
 |Description|Key binding|
 |---|---|
 |Reload window|Ctrl/CMD + R|
+|Toggle presentation mode|Ctrl/CMD + K|
+|Toggle distraction free mode|Ctrl/CMD + J|
 |Toggle focus mode|Ctrl/CMD + \\|
 |Toggle vim mode|Ctrl/CMD + I|
 |Toggle developer tools|Ctrl/CMD + Alt + I|
+
+## App
+
+|Description|Key binding|
+|---|---|
+|Switch writing mode|Ctrl/CMD + Shift + \\|
