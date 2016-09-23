@@ -24,4 +24,4 @@
 
 |Description|Key binding|
 |---|---|
-|Switch writing mode|Ctrl/CMD + Shift + \\|
+|Switch writing mode|Ctrl/CMD + Shift + M|
