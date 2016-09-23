@@ -14,6 +14,7 @@
 |Description|Key binding|
 |---|---|
 |Reload window|Ctrl/CMD + R|
+|Toggle Night Mode|Ctrl//CMD + Shift + N|
 |Toggle presentation mode|Ctrl/CMD + K|
 |Toggle distraction free mode|Ctrl/CMD + J|
 |Toggle focus mode|Ctrl/CMD + \\|
