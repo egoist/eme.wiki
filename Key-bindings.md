@@ -26,3 +26,5 @@
 |Description|Key binding|
 |---|---|
 |Switch writing mode|Ctrl/CMD + Shift + M|
+|Activate tab on the left|Ctrl/CMD + Shift + [|
+|Activate tab on the right|Ctrl/CMD + Shift + ]|
