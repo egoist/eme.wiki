@@ -1,0 +1,1 @@
+Check out the [markdown-it-katex](https://github.com/waylonflinn/markdown-it-katex/blob/master/README.md#examples) examples for using inline or block-level Tex expressions.
